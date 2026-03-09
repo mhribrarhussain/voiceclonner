@@ -1,0 +1,11 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+output.wav
+output.mp3
+output.flac
+saved_voices/
+*.pth
+.env

@@ -1,0 +1,9 @@
+TTS==0.22.0
+torch
+torchaudio
+gradio
+numpy
+noisereduce
+pydub
+soundfile
+openai-whisper
